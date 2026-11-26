@@ -1,3 +1,7 @@
+> [!WARNING]
+> **Unmaintained, archived on 26 November 2026.** shadow-useragent read its user agents from a server that no longer
+> exists, so it no longer works: every call ends in "API Unavailable". It gets no more updates.
+
 shadow-useragent
 ==============
 
